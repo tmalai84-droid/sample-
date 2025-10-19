@@ -1,0 +1,9 @@
+<html>
+<head><title>BMI Calculation</title></head>
+<body>
+<h1>BMI Calculation</h1>
+<input type="text">Enter your wight</input>
+<input type="text">Enter your height</input>
+<button>calculate your BMI</button>
+</body>
+</html>
